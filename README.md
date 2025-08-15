@@ -1,4 +1,4 @@
-# Differential Gaussian Rasterization
+# TC Differential Gaussian Rasterization
 
 Updated 3D-GS Rasterizer for Speedy-Splat. Please cite our work as well as 3D-GS if you find this code useful to your research!
 
