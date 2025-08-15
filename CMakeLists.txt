@@ -19,10 +19,10 @@ add_library(CudaRasterizer
 	cuda_rasterizer/rasterizer.h
 	cuda_rasterizer/tcgs/tcgs.h
 	cuda_rasterizer/tcgs/tcgs_utils.h
-	cuda_rasterizer/tcgs/tcgs
+	cuda_rasterizer/tcgs/tcgs_forward.cu
 )
 
-set_target_properties(CudaRasterizer PROPERTIES CUDA_ARCHITECTURES "70;75;86")
+set_target_properties(CudaRasterizer PROPERTIES CUDA_ARCHITECTURES "75;86")
 
 target_include_directories(CudaRasterizer PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/cuda_rasterizer)
 target_include_directories(CudaRasterizer PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/cuda_rasterizer/tcgs)
